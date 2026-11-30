@@ -3,8 +3,8 @@
 ! Expires: 1 day
 
 ! --- ALLOWLIST (Unblock broken sites/domains) ---
-@@||app.fabric.microsoft.com^$stealth,content,extension,jsinject,urlblock
-@@||pbilhe.powerbi.com^$stealth,content,extension,jsinject,urlblock
+@@||fabric.microsoft.com^$stealth,content,extension,jsinject,urlblock
+@@||powerbi.com^$stealth,content,extension,jsinject,urlblock
 
 ! --- BLOCKLIST (Block unwanted domains/URLs) ---
 ! ||domain.com^ — Blocks the domain and all its subdomains.
