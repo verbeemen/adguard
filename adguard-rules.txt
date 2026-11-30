@@ -1,0 +1,10 @@
+! Title: Adguard Rules
+! Description: Shared allowlist and blocklist for AdGuard devices
+
+! --- ALLOWLIST (Unblock broken sites/domains) ---
+@@||app.fabric.microsoft.come^
+@@||pbilhe.powerbi.com^
+
+! --- BLOCKLIST (Block unwanted domains/URLs) ---
+! ||domain.com^ — Blocks the domain and all its subdomains.
+||https://temptation.hln.be^
