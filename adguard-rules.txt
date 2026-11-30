@@ -5,6 +5,8 @@
 ! --- ALLOWLIST (Unblock broken sites/domains) ---
 @@||fabric.microsoft.com^$stealth,content,extension,jsinject,urlblock
 @@||powerbi.com^$stealth,content,extension,jsinject,urlblock
+@@||dc.services.visualstudio.com^$stealth,content,extension,jsinject,urlblock
+@@||js.monitor.azure.com^$stealth,content,extension,jsinject,urlblock
 
 ! --- BLOCKLIST (Block unwanted domains/URLs) ---
 ! ||domain.com^ — Blocks the domain and all its subdomains.
