@@ -1,0 +1,22 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        // Schoon houden van de explorer (verbergt systeem-rommel)
+        "files.exclude": {
+            "**/.pytest_cache": true,
+            "**/.ipynb_checkpoints": true,
+            "**/__pycache__": true,
+            "**/.venv": true,
+            "**/.mypy_cache": true
+        },
+        "workbench.colorCustomizations": {
+            "titleBar.activeBackground": "#4171ffbf",
+            "titleBar.activeForeground": "#000000"
+        },
+        "liveServer.settings.multiRootWorkspaceName": "aves"
+    }
+}
