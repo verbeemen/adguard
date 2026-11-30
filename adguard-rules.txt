@@ -8,6 +8,9 @@
 @@||api.powerbi.com^$domain=app.fabric.microsoft.com
 @@||analysis.windows.net^$domain=app.fabric.microsoft.com
 
+!# VRT Max
+@@||imasdk.googleapis.com^
+
 ! --- BLOCKLIST (Block unwanted domains/URLs) ---
 ! ||domain.com^ — Blocks the domain and all its subdomains.
 ||temptation.hln.be^
