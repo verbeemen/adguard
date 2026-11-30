@@ -1,5 +1,6 @@
 ! Title: Adguard Rules
 ! Description: Shared allowlist and blocklist for AdGuard devices
+! Expires: 1 day
 
 ! --- ALLOWLIST (Unblock broken sites/domains) ---
 @@||app.fabric.microsoft.com^

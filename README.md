@@ -118,14 +118,3 @@ direct navigation to a page. An exception normally overrides matching blocking
 rules, but not every possible filter or platform behavior. See the
 [AdGuard rule syntax](https://adguard.com/kb/general/ad-filtering/create-own-filters/)
 for details and compatibility.
-
-**Current list:** review `app.fabric.microsoft.come` for a possible typo.
-The block rule `||https://temptation.hln.be^` also combines a domain anchor
-with a URL scheme; for a domain rule use `||temptation.hln.be^` instead if
-that is the intended target. Verify changes before publishing.
-
-If a rule does not work, confirm the URL is reachable and the filter has
-updated, then check the rule syntax, AdGuard's filtering log where available,
-and platform limitations. Some encrypted traffic or apps may require additional
-configuration. Temporarily disabling the custom filter can help identify
-whether it is responsible for a broken site.
