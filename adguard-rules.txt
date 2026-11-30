@@ -3,6 +3,10 @@
 ! Expires: 1 day
 
 ! --- ALLOWLIST (Unblock broken sites/domains) ---
+!# Fabric
+@@||app.fabric.microsoft.com^
+@@||api.powerbi.com^$domain=app.fabric.microsoft.com
+@@||analysis.windows.net^$domain=app.fabric.microsoft.com
 
 ! --- BLOCKLIST (Block unwanted domains/URLs) ---
 ! ||domain.com^ — Blocks the domain and all its subdomains.
